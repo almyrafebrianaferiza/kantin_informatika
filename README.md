@@ -20,14 +20,6 @@ Sistem Pemesanan: Memudahkan pengguna memilih menu, mengatur jumlah pesanan, dan
 
 Antarmuka Responsif & Intuitif: Desain tampilan yang bersih dan nyaman digunakan baik melalui perangkat desktop maupun mobile.
 
-🛠️ Teknologi yang Digunakan
-
-(Sesuaikan bagian ini dengan teknologi yang ada di dalam project kamu)
-
-Frontend: HTML5, CSS3, JavaScript (atau framework seperti Bootstrap / Tailwind CSS / Flutter)
-
-Tools: Antigravity, Git & GitHub, Browser / Live Server
-
 🚀 Cara Menjalankan Project di Lokal
 
 Clone repository ini:
@@ -39,20 +31,9 @@ Masuk ke direktori project:
 
 cd kantin_informatika
 
-
 Jalankan Project:
 
 Buka file utama (misalnya index.html) langsung melalui browser, atau jalankan menggunakan Live Server / server lokal lainnya.
-
-📂 Struktur Direktori
-
-kantin_informatika/
-├── assets/          # Gambar menu, ikon, dan file media
-├── css/             # File styling tampilan (jika terpisah)
-├── js/              # Logika interaktif dan perhitungan pesanan (jika terpisah)
-├── index.html       # Halaman utama aplikasi
-└── README.md        # Dokumentasi project
-
 
 📄 Lisensi
 
